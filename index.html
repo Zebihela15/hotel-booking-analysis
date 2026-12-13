@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.youtube.com https://s.ytimg.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; media-src 'self' blob: data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com; connect-src 'self' data: blob: https://sheets.googleapis.com https://www.googleapis.com https://oauth2.googleapis.com https://script.google.com https://script.googleusercontent.com https://fonts.googleapis.com https://fonts.gstatic.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Chi tiêu">
+<meta name="theme-color" content="#fdeef4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1a1b35" media="(prefers-color-scheme: dark)">
+<title>Chi tiêu</title>
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css?v=5.0.1">
+</head>
+<body>
+<div id="oops"></div>
+<div id="app"></div>
+<nav id="nav">
+  <button data-act="tab" data-tab="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v8a2 2 0 0 1-2 2h-4v-6H9v6H5a2 2 0 0 1-2-2z"/></svg>Tổng quan</button>
+  <button data-act="tab" data-tab="stats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 20V11M12 20V5M19 20v-6"/></svg>Thống kê</button>
+  <button class="fab" data-act="add" aria-label="Thêm giao dịch">+</button>
+  <button data-act="tab" data-tab="hist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>Lịch sử</button>
+  <button data-act="tab" data-tab="debt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg>Tiện ích</button>
+</nav>
+<div id="side"></div>
+<div id="decor"></div><div id="decor2" aria-hidden="true"></div>
+<button id="bunny" data-act="bunny" aria-label="Trò chuyện với Bông"></button><div id="bubble"></div>
+<input type="file" id="rcpt" accept="image/*" hidden>
+<div id="scrim" data-act="close"></div>
+<section id="sheet" role="dialog" aria-modal="true"><div class="grab"></div><div id="sheetHead"></div><div id="sheetBody"></div></section>
+<div id="gate"></div>
+<div id="toast"></div>
+<script src="config.js"></script>
+<script src="boot.js?v=5.0.1"></script>
+<script src="app.js?v=5.0.1"></script>
+</body>
+</html>
